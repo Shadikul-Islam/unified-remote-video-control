@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+  <grid>
+    <row weight="wrap">
+      <label id="title" text="" />
+    </row>
+    <row weight="wrap">
+      <label id="time" weight="4" text="" />
+      <button id="scrollbtn" weight="1" text="Scroll" ontap="scrollmode" />
+    </row>
+    <row weight="9">
+      <button text="L" weight="1" ontap="lclick" />
+      <touch id="touch" weight="9"
+        ontap="tap"
+        onhold="hold"
+        ondoubletap="double"
+        ontouchdelta="delta"
+        text="Touchpad" />
+      <button text="R" weight="1" ontap="rclick" />
+    </row>
+    <row weight="3">
+      <button text="Fullscreen" ontap="fullscreen" />
+      <button text="↑" ontap="up" />
+      <button text="Double Click" ontap="dblclick" />
+    </row>
+    <row weight="6">
+      <button text="←" ontap="left" />
+      <button text="Space" ontap="space" />
+      <button text="→" ontap="right" />
+    </row>
+    <row weight="3">
+      <button text="Esc" ontap="esc" />
+      <button text="↓" ontap="down" />
+      <button text="Mute" ontap="mute" />
+    </row>
+    <row weight="wrap">
+      <button text="Sub -" ontap="subminus" />
+      <button text="Sub VLC" ontap="subtitle" />
+      <button text="Sub +" ontap="subplus" />
+    </row>
+    <row weight="wrap">
+      <button text="Prev" ontap="prev" />
+      <button text="CC" ontap="cc" />
+      <button text="Next" ontap="next" />
+    </row>
+    <row weight="wrap">
+      <button text="PC Vol -" ontap="pcvoldown" />
+      <button text="Audio VLC" ontap="audio" />
+      <button text="PC Vol +" ontap="pcvolup" />
+    </row>
+  </grid>
+</layout>
