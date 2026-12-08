@@ -4,7 +4,9 @@ A custom [Unified Remote](https://www.unifiedremote.com/) remote for controlling
 
 It lives in its own folder and does not change any built-in Unified Remote file.
 
-<img src="docs/screenshot.jpg" width="320" alt="Video Control layout on iPhone">
+<p align="center">
+  <img src="docs/screenshot.jpg" width="320" alt="Video Control layout on iPhone">
+</p>
 
 ## Features
 
@@ -15,20 +17,6 @@ It lives in its own folder and does not change any built-in Unified Remote file.
 - PC volume up and down
 - Now playing at the top: video title, elapsed time, total time and remaining time
 - Scroll mode: one button turns the touchpad into a scroll pad (goes back to cursor mode by itself after 15 seconds without touch)
-
-## Layout
-
-```
-Title (now playing)
-Time: elapsed / total (-remaining)        [Scroll]
-L  |        Touchpad        |  R
-Fullscreen |  Up    | Double Click
-Left       | Space  | Right
-Esc        |  Down  | Mute
-Sub -      | Sub VLC | Sub +
-Prev       | CC      | Next
-PC Vol -   | Audio VLC | PC Vol +
-```
 
 ## Tested on
 
